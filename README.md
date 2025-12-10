@@ -142,19 +142,11 @@ Las contribuciones son bienvenidas. Por favor:
 4. Push a la rama (`git push origin feature/AmazingFeature`)
 5. Abre un Pull Request
 
-## 📄 Licencia
 
-Este proyecto es de código privado. Todos los derechos reservados.
+👩‍💻 Autora
 
-## 👤 Autor
-
-**barvaro0411**
-- GitHub: [@barvaro0411](https://github.com/barvaro0411)
-
-## 📞 Soporte
-
-Si encuentras algún problema o tienes sugerencias, por favor abre un [issue](https://github.com/barvaro0411/FinancIA-Mobile/issues).
-
+Paula Acosta
+GitHub: @PaulaFabiaa
 ---
 
-⭐ Si este proyecto te fue útil, considera darle una estrella!
+
