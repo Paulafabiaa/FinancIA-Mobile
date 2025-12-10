@@ -117,7 +117,7 @@ dependencies {
     implementation("com.airbnb.android:lottie-compose:6.5.0")
     implementation("com.google.accompanist:accompanist-placeholder-material:0.34.0")
 
-    val cameraVersion = "1.3.0"
+    val cameraVersion = "1.5.2"
     implementation("androidx.camera:camera-core:$cameraVersion")
     implementation("androidx.camera:camera-camera2:$cameraVersion")
     implementation("androidx.camera:camera-lifecycle:$cameraVersion")
