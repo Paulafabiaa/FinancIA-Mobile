@@ -38,7 +38,7 @@ jobs:
         run: ./gradlew --stacktrace clean bundleRelease
 
       - name: Upload AAB artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: app-release-aab
           path: app/build/outputs/bundle/release/*.aab
