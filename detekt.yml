@@ -1,0 +1,28 @@
+style:
+  MagicNumber:
+    active: true
+    ignoreNumbers: [ -1, 0, 1, 2 ]
+  MaxLineLength:
+    active: true
+    maxLineLength: 140
+  WildcardImport:
+    active: true
+  UnusedImports:
+    active: true
+
+naming:
+  TopLevelPropertyNaming:
+    active: false
+  FunctionNaming:
+    active: true
+
+performance:
+  SpreadOperator:
+    active: true
+
+complexity:
+  LongParameterList:
+    active: true
+    threshold: 7
+  TooManyFunctions:
+    active: false

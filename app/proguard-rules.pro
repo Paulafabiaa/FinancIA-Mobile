@@ -1,0 +1,7 @@
+-keepattributes Signature, InnerClasses, EnclosingMethod
+-keep class com.financia.mobile.data.model.** { *; }
+-keep class com.financia.mobile.data.local.entity.** { *; }
+-dontwarn okhttp3.**
+-keep class * extends androidx.room.RoomDatabase
+-keep @androidx.room.* class * { *; }
+-keepclassmembers @androidx.room.* class * { *; }
